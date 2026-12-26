@@ -73,6 +73,30 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 
 #### Board Structure
 
-Dimensions: 229mm x 52mm
-Layers: 2
+## PCB Specifications
+
+<table align="left">
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Dimensions</b></td>
+      <td>229 mm × 52 mm</td>
+    </tr>
+    <tr>
+      <td><b>Layers</b></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><b>Material</b></td>
+      <td>FR-4</td>
+    </tr>
+  </tbody>
+</table>
+
+<br clear="left"/>
 
