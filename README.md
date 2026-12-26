@@ -71,9 +71,7 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 <br clear="left"/>
 <br clear="left"/>
 
-#### Board Structure
-
-## PCB Specifications
+#### Board Specs
 
 <table align="left">
   <thead>
