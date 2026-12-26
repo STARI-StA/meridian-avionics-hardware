@@ -9,7 +9,7 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 <table align="left">
   <thead>
     <tr>
-      <th>Subsystem</th>
+      <th>System</th>
       <th>Component</th>
       <th>Role</th>
     </tr>
