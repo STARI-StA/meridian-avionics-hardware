@@ -73,11 +73,11 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 
 #### Board Specs
 
-<table align="left">
+<table>
   <thead>
     <tr>
-      <th>Parameter</th>
-      <th>Value</th>
+      <th width="390">Parameter</th>
+      <th width="390">Value</th>
     </tr>
   </thead>
   <tbody>
