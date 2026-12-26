@@ -6,51 +6,73 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 
 
 ## Key Specs :rocket:
-#### Components
+### Component List
+
 <table align="left">
   <thead>
     <tr>
-      <th>System</th>
+      <th>Subsystem</th>
       <th>Component</th>
       <th>Role</th>
+      <th>Protocol</th>
+      <th>Mounting</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center">Command</td>
+      <td align="center"><b>Command</b></td>
       <td><code>Pi Zero 2W</code></td>
       <td>Controller</td>
+      <td align="center">-</td>
+      <td align="center">THT</td>
     </tr>
     <tr>
-      <td rowspan="2" align="center">Ground Comms</td>
+      <td rowspan="2" align="center"><b>Ground Comms</b></td>
       <td><code>Lambda68</code></td>
       <td>868 MHz transceiver</td>
+      <td align="center">SPI</td>
+      <td align="center">SMT (castellated)</td>
     </tr>
     <tr>
       <td><code>Ceramic Chip Antenna</code></td>
       <td>868 MHz antenna</td>
+      <td align="center">-</td>
+      <td align="center">SMT</td>
     </tr>
     <tr>
-      <td rowspan="3" align="center">Measurement</td>
+      <td rowspan="3" align="center"><b>Measurement</b></td>
       <td><code>BMP388</code></td>
       <td>Barometer</td>
+      <td align="center">I2C</td>
+      <td align="center">THT</td>
     </tr>
     <tr>
       <td><code>Adafruit LSM6DSO32</code></td>
       <td>IMU</td>
+      <td align="center">I2C</td>
+      <td align="center">THT</td>
     </tr>
     <tr>
       <td><code>Adafruit Ultimate GPS</code></td>
       <td>GPS</td>
+      <td align="center">UART</td>
+      <td align="center">THT</td>
     </tr>
     <tr>
-      <td align="center">Power</td>
+      <td align="center"><b>Power</b></td>
       <td><code>Adafruit PowerBoost 1000 Basic</code></td>
       <td>5 V boost converter</td>
+      <td align="center">-</td>
+      <td align="center">THT</td>
     </tr>
   </tbody>
 </table>
+
+<br clear="left"/>
 <br clear="left"/>
 
-#### Communication Protocols
-The board makes use of 3 serial communication protocols. The GPS system is UART, the sensors are I2C and the comms are SPI.
+#### Board Structure
+
+Dimensions: 229mm x 52mm
+Layers: 2
+
