@@ -16,12 +16,12 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
   </thead>
   <tbody>
     <tr>
-      <td align="center"><b>Command</b></td>
+      <td align="center">Command</td>
       <td><code>Pi Zero 2W</code></td>
       <td>Controller</td>
     </tr>
     <tr>
-      <td rowspan="2" align="center"><b>Ground Comms</b></td>
+      <td rowspan="2" align="center">Ground Comms</td>
       <td><code>Lambda68</code></td>
       <td>868 MHz transceiver</td>
     </tr>
@@ -30,7 +30,7 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
       <td>868 MHz antenna</td>
     </tr>
     <tr>
-      <td rowspan="3" align="center"><b>Measurement</b></td>
+      <td rowspan="3" align="center">Measurement</td>
       <td><code>BMP388</code></td>
       <td>Barometer</td>
     </tr>
@@ -43,7 +43,7 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
       <td>GPS</td>
     </tr>
     <tr>
-      <td align="center"><b>Power</b></td>
+      <td align="center">Power</td>
       <td><code>Adafruit PowerBoost 1000 Basic</code></td>
       <td>5 V boost converter</td>
     </tr>
