@@ -6,16 +6,47 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 
 
 ## Key Specs :rocket:
-### Component List
-##### Command
-* Pi Zero 2W controller
-##### Ground Communications
-* Lambda68 Transceiver (868 MHz)
-* Ceramic 868 MHz Chip Antenna
-##### Measurement
-* BMP388 Barometer
-* Adafruit LSM6DSO32 IMU
-* Adafruit Ultimate GPS
-##### Power
-* Adafruit PowerBoost 1000 Basic
+<table align="center">
+  <thead>
+    <tr>
+      <th>Subsystem</th>
+      <th>Component</th>
+      <th>Role</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>🧠 Command</b></td>
+      <td><code>Pi Zero 2W</code></td>
+      <td>Controller</td>
+    </tr>
+    <tr>
+      <td rowspan="2" align="center"><b>📡 Ground Comms</b></td>
+      <td><code>Lambda68</code></td>
+      <td>868 MHz transceiver</td>
+    </tr>
+    <tr>
+      <td><code>Ceramic Chip Antenna</code></td>
+      <td>868 MHz antenna</td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>📊 Measurement</b></td>
+      <td><code>BMP388</code></td>
+      <td>Barometer</td>
+    </tr>
+    <tr>
+      <td><code>Adafruit LSM6DSO32</code></td>
+      <td>IMU</td>
+    </tr>
+    <tr>
+      <td><code>Adafruit Ultimate GPS</code></td>
+      <td>GPS</td>
+    </tr>
+    <tr>
+      <td align="center"><b>🔋 Power</b></td>
+      <td><code>Adafruit PowerBoost 1000 Basic</code></td>
+      <td>5 V boost converter</td>
+    </tr>
+  </tbody>
+</table>
   
