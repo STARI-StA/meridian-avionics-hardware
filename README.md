@@ -6,6 +6,7 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 
 
 ## Key Specs :rocket:
+#### Components
 <table align="left">
   <thead>
     <tr>
@@ -49,4 +50,7 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
     </tr>
   </tbody>
 </table>
-  
+
+#### Communication Protocols
+The board makes use of 3 serial communication protocols: I2C, UART and SPI.
+
