@@ -71,7 +71,9 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
 <br clear="left"/>
 <br clear="left"/>
 
-#### Board Specs
+### Specifications
+
+## PCB Specifications
 
 <table>
   <thead>
@@ -92,6 +94,18 @@ This repository hosts the Kicad project for the hardware of the Meridian I avion
     <tr>
       <td><b>Material</b></td>
       <td>FR-4</td>
+    </tr>
+    <tr>
+      <td><b>Thickness</b></td>
+      <td>1.6 mm</td>
+    </tr>
+    <tr>
+      <td><b>RF Impedance</b></td>
+      <td>50 Ω</td>
+    </tr>
+    <tr>
+      <td><b>Battery</b></td>
+      <td>Li-Ion (3.7 V)</td>
     </tr>
   </tbody>
 </table>
